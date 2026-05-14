@@ -1,0 +1,19 @@
+# Qdrant storage
+qdrant_storage/
+
+# MongoDB
+mongo_data/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+
+# Env secrets
+.env
+
+config.py
+
+/config.py
